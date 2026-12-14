@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог — Hello Kitty Store</title><link rel="stylesheet" href="css/style.css">
+<script defer src="js/data.js"></script><script defer src="js/catalog.js"></script><script defer src="js/main.js"></script></head>
+<body><header class="site-header"><a class="logo" href="index.html">♡ HELLO KITTY <span>STORE</span></a><button class="menu-toggle" aria-label="Открыть меню">☰</button><nav class="nav"><a href="index.html">Главная</a><a class="active" href="catalog.html">Каталог</a><a href="contacts.html">Контакты</a><a class="cart-link" href="cart.html">Корзина <b data-cart-count>0</b></a></nav></header>
+<main class="page-wrap"><div class="page-title"><span class="eyebrow">Найди свою милоту</span><h1>Каталог товаров</h1><p>Выбирай то, что поднимает настроение ♡</p></div>
+<section class="catalog-tools"><label class="field grow">Поиск по названию<input id="search-input" type="search" placeholder="Например, часы..."></label>
+<label class="field">Категория<select id="category-filter"><option value="all">Все категории</option><option value="Аксессуары">Аксессуары</option><option value="Электроника">Электроника</option><option value="Для дома">Для дома</option><option value="Сумки">Сумки</option></select></label>
+<label class="field">Сортировка<select id="sort-select"><option value="default">По умолчанию</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option></select></label></section>
+<div class="catalog-meta"><span id="results-count">Товары</span><button id="reset-filters" class="plain-button">Сбросить фильтры</button></div>
+<div id="catalog-products" class="product-grid"></div><p id="empty-state" class="empty-state hidden">Ничего не нашлось. Попробуй изменить запрос ♡</p>
+</main><footer class="footer"><span>♡ Hello Kitty Store</span><span>Учебный проект · КР №4</span></footer></body></html>
